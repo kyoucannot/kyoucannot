@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>@kyoucannot | System</title>
+    <style>
+        body {
+            background-color: #050505;
+            color: #33ff33;
+            font-family: 'Courier New', monospace;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+            padding: 20px;
+            text-shadow: 0 0 5px rgba(51, 255, 51, 0.5);
+        }
+        .terminal-box {
+            width: 100%;
+            max-width: 420px;
+            background: #000;
+            border: 2px solid #33ff33;
+            border-radius: 4px;
+            padding: 25px;
+            box-shadow: 0 0 20px rgba(51, 255, 51, 0.2);
+        }
+        .header {
+            text-align: center;
+            border-bottom: 2px dashed #33ff33;
+            padding-bottom: 15px;
+            margin-bottom: 20px;
+        }
+        .header h1 { font-size: 1.5rem; margin: 5px 0; }
+        .header p { font-size: 0.85rem; color: rgba(51,255,51,0.7); }
+        .links { display: flex; flex-direction: column; gap: 10px; }
+        .term-btn {
+            display: block;
+            text-align: left;
+            padding: 12px;
+            background: transparent;
+            color: #33ff33;
+            text-decoration: none;
+            border: 1px solid transparent;
+        }
+        .term-btn:hover {
+            background: #33ff33;
+            color: #000;
+            text-shadow: none;
+            font-weight: bold;
+        }
+        .widget {
+            border: 1px solid #33ff33;
+            margin-top: 20px;
+            padding: 15px;
+            font-size: 0.85rem;
+        }
+    </style>
+</head>
+<body>
+    <div class="terminal-box">
+        <div class="header">
+            <h1>> ACCESS_GRANTED: @kyoucannot</h1>
+            <p>Status: Online // System optimal</p>
+        </div>
+        <div class="links">
+            <a href="https://x.com" target="_blank" class="term-btn">[01] Connect on X Feed</a>
+            <a href="#" class="term-btn">[02] Access Central Portfolio</a>
+            <a href="#" class="term-btn">[03] Transmission / Message</a>
+        </div>
+        <div class="widget">
+            <strong>[!] CURRENT_LOG:</strong> <br>
+            Building systems and writing code.
+        </div>
+    </div>
+</body>
+</html>
